@@ -9,9 +9,9 @@ export default function Hero() {
       <div className="flex flex-row px-2">
         <div className="w-full   lg:grid grid xl:grid content-center lg:content-center lg:justify-items-center xl:justify-items-center 2xl:justify-items-center xl:content-center xl:grid-cols-2 grid-cols-1  lg:grid-cols-2  lg:px-[140px] 2xl:grid 2xl:content-center    justify-items-center">
           <div className="flex flex-col items-start justify-center px-2 text-black lg:px-0">
-            
+
             <h1 className="text-5xl font-bold lg:text-7xl ">English ZIM</h1>
-           
+
             <h3 className="py-6 text-2xl font-bold lg:text-3xl">
               Personalized English learning
             </h3>
@@ -22,15 +22,15 @@ export default function Hero() {
               time and without pressure.
             </p>
             <div className="flex flex-row items-center justify-center gap-4 py-4 lg:py-12">
-              <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">
-              <button className="px-4 lg:px-16 font-medium hover:bg-[#bd001c]   py-4 rounded-full text-white bg-[#da1e39]">
-                Level test English
-              </button>
+              <a href="/" target="_blank" rel="noopener noreferrer">
+                <button className="px-4 lg:px-16 font-medium hover:bg-[#bd001c]   py-4 rounded-full text-white bg-[#da1e39]">
+                  Level test English
+                </button>
               </a>
-              <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">
-              <button className="px-4 py-4 hover:bg-[#ffbec8]  font-medium text-black bg-white border rounded-full lg:px-16">
-                Schedule a trail lesson
-              </button>
+              <a href="/" target="_blank" rel="noopener noreferrer">
+                <button className="px-4 py-4 hover:bg-[#ffbec8]  font-medium text-black bg-white border rounded-full lg:px-16">
+                  Schedule a trail lesson
+                </button>
               </a>
             </div>
           </div>
@@ -79,7 +79,7 @@ export default function Hero() {
               10,000 + Students
             </h5>
             <p className="text-[#ed99aa] font-medium text-sm lg:text-lg">
-              Vietnam 
+              Vietnam
             </p>
           </div>
         </div>
